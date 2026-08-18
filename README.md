@@ -20,4 +20,4 @@ CareerPilot is an AI-powered placement preparation platform for college students
 3. No build steps or local server required!
 
 ## Live Demo
-[Deployment URL Placeholder]
+[CareerPilot Live Demo](https://ravindersiyag2005.github.io/careerpilot/)

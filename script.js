@@ -95,4 +95,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
         observer.observe(dashboardMockup);
     }
+
+    // 3. Easter Egg
+    const easterEggTrigger = document.getElementById('easter-egg-trigger');
+    if (easterEggTrigger) {
+        let isEasterEggActive = false;
+        const originalHTML = '<span class="score-value" id="score-value">82</span><span class="score-percent">%</span>';
+        
+        const triggerEasterEgg = () => {
+            const currentScore = document.getElementById('score-value');
+            // Only allow after initial animation is fully complete (score is exactly 82)
+            if (isEasterEggActive || !currentScore || currentScore.textContent !== '82') return;
+            
+            isEasterEggActive = true;
+            easterEggTrigger.innerHTML = '<span class="score-message">You found the<br>extra 18%.</span>';
+            
+            setTimeout(() => {
+                easterEggTrigger.innerHTML = originalHTML;
+                isEasterEggActive = false;
+            }, 2000);
+        };
+
+        easterEggTrigger.addEventListener('click', triggerEasterEgg);
+        easterEggTrigger.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                triggerEasterEgg();
+            }
+        });
+    }
 });

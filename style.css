@@ -818,3 +818,41 @@ button:focus-visible {
         width: 100%;
     }
 }
+
+/* ==========================================================================
+   Easter Egg
+   ========================================================================== */
+
+#easter-egg-trigger {
+    transition: transform 0.2s ease;
+    user-select: none;
+    border-radius: var(--radius-sm);
+}
+
+#easter-egg-trigger:hover,
+#easter-egg-trigger:focus-visible {
+    cursor: pointer;
+    transform: scale(1.02);
+}
+
+#easter-egg-trigger:hover .score-value,
+#easter-egg-trigger:hover .score-percent,
+#easter-egg-trigger:focus-visible .score-value,
+#easter-egg-trigger:focus-visible .score-percent {
+    color: var(--color-accent);
+}
+
+.score-message {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-accent);
+    animation: fadeIn 0.3s ease;
+    text-align: center;
+    line-height: 1.4;
+    padding: 10px 0;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}

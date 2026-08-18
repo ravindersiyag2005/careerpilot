@@ -8,12 +8,13 @@ The primary reason is that this assignment is a static marketing landing page. R
 
 ### 2. One trade-off made under the time limit
 
-**Trade-off: Static Dashboard Mockup vs. Interactive Component**
-Under the time limit, I prioritized a highly polished, visually realistic static dashboard mockup with a single, purposeful micro-interaction (the readiness score animating on scroll). 
+**Trade-off: Static dashboard mockup vs. fully interactive product preview**
 
-If I had a real week, I would have built the dashboard preview as a fully interactive component. Users could click the "Practice" or "Analytics" tabs to see different states of the UI, or hover over the skill progress bars to see detailed tooltips. This would have made the "Show the actual product" requirement even stronger by letting users 'feel' the product rather than just looking at a static snapshot. 
+Given the time limit, I prioritized a polished and realistic dashboard mockup with one purposeful micro-interaction: the placement-readiness score and skill bars animate when the dashboard enters the viewport.
 
-*(Note: To strictly adhere to the assignment's rule regarding honesty and avoiding fake features, we actively chose to omit a "Sign in" button and remove the placeholder "Privacy" link from the footer. Furthermore, the final "Start Preparing" CTA is designed as a visual prototype that links to the bottom of the page (`#start`) rather than deceiving the user with a fake signup flow.)*
+With more time, I would make the dashboard tabs interactive so users could switch between different Practice and Analytics views. This would make the product preview more interactive while keeping the same overall design.
+
+I also deliberately avoided adding a sign-in flow, testimonials, user statistics, or company logos because the product is a concept and I didn't want to imply functionality or traction that doesn't exist. The main CTA therefore acts as a landing-page prototype rather than pretending that a complete signup flow is available.
 
 ### 3. AI usage
 

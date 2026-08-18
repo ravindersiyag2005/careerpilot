@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPilot - Prepare smarter. Get placement-ready.</title>
+    <meta name="description" content="An AI-powered placement preparation platform for college students. Practice smarter, identify weak areas, and get placement-ready.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#main-content" class="brand" aria-label="CareerPilot home"><span class="brand-mark"></span>CareerPilot</a>
+            
+            <nav class="nav-desktop">
+                <a href="#product" class="nav-link">Product</a>
+                <a href="#how-it-works" class="nav-link">How it works</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#start" class="btn btn-primary">Start Preparing</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="mobile-nav-container">
+            <a href="#product" class="mobile-nav-link">Product</a>
+            <a href="#how-it-works" class="mobile-nav-link">How it works</a>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="eyebrow">PLACEMENT PREPARATION, SIMPLIFIED</span>
+                    <h1 class="hero-title">Prepare smarter.<br>Get placement-ready.</h1>
+                    <p class="hero-subtitle">Practice smarter, identify your weak areas, and build the skills you need for your next opportunity.</p>
+                    <div class="hero-actions">
+                        <a href="#start" class="btn btn-primary btn-lg">Start Preparing</a>
+                    </div>
+                </div>
+                
+                <!-- Product Dashboard Mockup -->
+                <div class="hero-visual">
+                    <div class="dashboard-mockup" id="dashboard-mockup">
+                        <div class="mockup-header">
+                            <span class="mockup-brand"><span class="brand-mark"></span>CareerPilot</span>
+                            <div class="mockup-nav">
+                                <span class="active">Dashboard</span>
+                                <span>Practice</span>
+                                <span>Analytics</span>
+                            </div>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-card readiness-card">
+                                <h3 class="mockup-card-title">Placement Readiness</h3>
+                                <div class="readiness-score">
+                                    <span class="score-value" id="score-value">0</span><span class="score-percent">%</span>
+                                </div>
+                            </div>
+                            <div class="mockup-card progress-card">
+                                <h3 class="mockup-card-title">Skill Progress</h3>
+                                <div class="skill-row">
+                                    <span class="skill-name">DSA</span>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" data-target="78"></div></div>
+                                    <span class="skill-percent">78%</span>
+                                </div>
+                                <div class="skill-row">
+                                    <span class="skill-name">DBMS</span>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" data-target="72"></div></div>
+                                    <span class="skill-percent">72%</span>
+                                </div>
+                                <div class="skill-row">
+                                    <span class="skill-name">Aptitude</span>
+                                    <div class="skill-bar-bg"><div class="skill-bar-fill" data-target="91"></div></div>
+                                    <span class="skill-percent">91%</span>
+                                </div>
+                            </div>
+                            <div class="mockup-card recent-card">
+                                <h3 class="mockup-card-title">Recent Practice</h3>
+                                <div class="recent-item">
+                                    <div class="recent-dot"></div>
+                                    <span class="recent-text">DSA • Arrays</span>
+                                    <span class="recent-status">Completed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="product">
+            <div class="container">
+                <h2 class="section-title text-center">Everything you need to prepare with direction.</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon icon-practice">
+                            <div></div><div></div><div></div><div></div>
+                        </div>
+                        <h3 class="feature-title">Practice</h3>
+                        <p class="feature-desc">Practice questions based on your preparation goals.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-track">
+                            <div></div><div></div><div></div>
+                        </div>
+                        <h3 class="feature-title">Track</h3>
+                        <p class="feature-desc">Understand where you're improving and where you're struggling.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon icon-improve"></div>
+                        <h3 class="feature-title">Improve</h3>
+                        <p class="feature-desc">Use performance insights to focus your preparation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <div class="steps-container">
+                    <div class="step">
+                        <span class="step-number">01</span>
+                        <h3 class="step-title">Assess</h3>
+                        <p class="step-desc">Understand your current preparation level.</p>
+                    </div>
+                    <div class="step-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">02</span>
+                        <h3 class="step-title">Practice</h3>
+                        <p class="step-desc">Focus on the topics that matter.</p>
+                    </div>
+                    <div class="step-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">03</span>
+                        <h3 class="step-title">Improve</h3>
+                        <p class="step-desc">Track progress and prepare with direction.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="final-cta" id="start">
+            <div class="container cta-container text-center">
+                <h2 class="cta-title">Ready to prepare with a clearer plan?</h2>
+                <p class="cta-subtitle">Turn your preparation into progress.</p>
+                <a href="#start" class="btn btn-primary btn-lg">Start Preparing</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">CareerPilot</div>
+            <div class="footer-links">
+                <a href="#product">Product</a>
+                <a href="#how-it-works">How it works</a>
+            </div>
+            <div class="footer-copyright">&copy; 2026 CareerPilot</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

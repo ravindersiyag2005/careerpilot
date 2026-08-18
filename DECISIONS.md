@@ -17,6 +17,8 @@ If I had a real week, I would have built the dashboard preview as a fully intera
 
 ### 3. AI usage
 
-I utilized AI assistance during this project as a pair-programming partner.
-*   **What AI generated:** The boilerplate HTML structure, the initial CSS variable definitions, and the mathematical easing function for the JavaScript counter animation.
-*   **What was manually verified & changed:** I manually verified all responsive breakpoints, tweaking padding, font sizes, and container flex/grid layouts to ensure strict compliance with the 390px and 1440px requirements without horizontal scrolling. The design decisions—such as the specific color palette, crafting CSS-only feature icons, removal of the sign-in link for honesty, and adding `prefers-reduced-motion` support—were personally curated to achieve the requested "Minimal Premium SaaS aesthetic" and adhere strictly to the assignment's philosophy.
+I used AI as a development and review assistant during the project, mainly for brainstorming, implementation suggestions, and code review.
+
+AI assistance was used during the initial structure and parts of the animation logic. I reviewed, adapted, and tested the suggestions rather than using them as-is.
+
+I personally made and verified the key implementation decisions, including the Vanilla HTML/CSS/JavaScript approach, responsive behavior at 390px and 1440px, dashboard layout, visual system, CSS-based icons, mobile navigation, reduced-motion support, and the final micro-interaction. I also tested the page across the required breakpoints and iterated on the UI based on the actual rendered result.
